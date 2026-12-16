@@ -1,0 +1,99 @@
+{
+  "as_of": "2026-12-15",
+  "peak_date": "2026-10-06",
+  "taiex_1215_note": "TAIEX 2026-12-15 close 36,102.06 patched from TWSE official API (Yahoo bar empty); -2.50% on the day",
+  "live": {
+    "NDX": {
+      "peak_date": "2026-10-06",
+      "peak_close": 31224.47,
+      "last_date": "2026-12-15",
+      "last_close": 25728.48,
+      "drawdown_pct": -17.6,
+      "drawdown_intraday_close_basis_pct": -19.84,
+      "close_low_since_1120": {
+        "level": 25028.98,
+        "broken": null,
+        "current_gap_pct": 2.79
+      },
+      "first_close_at_or_below": {
+        "10": "2026-11-02",
+        "15": "2026-11-19",
+        "20": null,
+        "25": null,
+        "30": null,
+        "40": null,
+        "50": null
+      },
+      "days_from_peak": 70
+    },
+    "TAIEX": {
+      "peak_date": "2026-10-06",
+      "peak_close": 49822.55,
+      "last_date": "2026-12-15",
+      "last_close": 36102.06,
+      "drawdown_pct": -27.54,
+      "drawdown_intraday_close_basis_pct": -27.68,
+      "close_low_since_1120": {
+        "level": 36033.29,
+        "broken": null,
+        "current_gap_pct": 0.19
+      },
+      "first_close_at_or_below": {
+        "10": "2026-11-03",
+        "15": "2026-11-05",
+        "20": "2026-11-06",
+        "25": "2026-11-20",
+        "30": null,
+        "40": null,
+        "50": null
+      },
+      "days_from_peak": 70
+    },
+    "NVDA": {
+      "peak_date": "2026-10-06",
+      "peak_close": 239.24,
+      "last_date": "2026-12-15",
+      "last_close": 119.22,
+      "drawdown_pct": -50.17,
+      "drawdown_intraday_close_basis_pct": -50.17,
+      "close_low_since_1120": {
+        "level": 125.53,
+        "broken": "2026-12-14",
+        "current_gap_pct": -5.03
+      },
+      "first_close_at_or_below": {
+        "10": "2026-10-16",
+        "15": "2026-11-02",
+        "20": "2026-11-05",
+        "25": "2026-11-09",
+        "30": "2026-11-12",
+        "40": "2026-11-20",
+        "50": "2026-12-15"
+      },
+      "days_from_peak": 70
+    },
+    "SPX": {
+      "peak_date": "2026-10-06",
+      "peak_close": 7818.93,
+      "last_date": "2026-12-15",
+      "last_close": 6893.46,
+      "drawdown_pct": -11.84,
+      "drawdown_intraday_close_basis_pct": -11.84,
+      "close_low_since_1120": {
+        "level": 6910.39,
+        "broken": "2026-12-15",
+        "current_gap_pct": -0.24
+      },
+      "first_close_at_or_below": {
+        "10": "2026-11-20",
+        "15": null,
+        "20": null,
+        "25": null,
+        "30": null,
+        "40": null,
+        "50": null
+      },
+      "days_from_peak": 70
+    }
+  }
+}

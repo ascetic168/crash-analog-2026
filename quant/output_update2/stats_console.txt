@@ -1,0 +1,40 @@
+=== GSY basket update (through 2026-12-15) ===
+  ai_infra     2y@peak   231.8%  dd@2026-10-06  -33.8%  max dd  -41.3% (2026-11-20)  crossed-40%: True
+  hyperscaler  2y@peak    29.5%  dd@2026-10-06  -10.9%  max dd  -11.8% (2026-11-20)  crossed-40%: False
+  full_ai      2y@peak   209.3%  dd@2026-10-06  -31.0%  max dd  -38.2% (2026-11-20)  crossed-40%: False
+
+=== LPPLS confidence (rolling windows, through 2026-12-15) ===
+  NDX: qual 18/18  conf<=6m 1.0  tc by month: {'2026-09': 6, '2026-10': 5, '2026-11': 3, '2026-12': 3, '2027-01': 1}
+  NVDA: qual 18/18  conf<=6m 1.0  tc by month: {'2026-11': 11, '2026-12': 7}
+  TAIEX: qual 18/18  conf<=6m 0.5  tc by month: {'2027-01': 7, '2027-02': 2, '2027-03': 2, '2027-04': 1, '2027-06': 1, '2027-07': 1, '2027-08': 1, '2027-09': 1, '2027-10': 1, '2027-11': 1}
+
+=== LPPL: lppl_validation_ndx1999 ===
+  1997-01-02 -> 1999-03-31  qual=15  tc_best=1999-08-10 tc_qual=1999-08-10
+      qualifying: m=0.10 w=10.43 B=-4.640 rmse=0.0630
+  1997-01-02 -> 1999-06-30  qual=15  tc_best=1999-09-23 tc_qual=1999-09-23
+      qualifying: m=0.72 w=4.20 B=-0.703 rmse=0.0672
+  1997-01-02 -> 1999-09-30  qual=15  tc_best=2000-01-02 tc_qual=2000-01-02
+      qualifying: m=0.90 w=4.74 B=-0.552 rmse=0.0659
+  1997-01-02 -> 1999-12-31  qual=15  tc_best=2001-01-19 tc_qual=2001-01-19
+      qualifying: m=0.10 w=9.68 B=-9.927 rmse=0.0645
+  1997-01-02 -> 2000-03-27  qual=15  tc_best=2001-01-21 tc_qual=2001-01-21
+      qualifying: m=0.10 w=9.56 B=-9.987 rmse=0.0631
+
+=== LPPL: lppl_ndx_2026 ===
+  2023-01-03 -> 2026-10-06  qual=15  tc_best=2026-10-09 tc_qual=2026-10-09
+      qualifying: m=0.90 w=6.45 B=-0.253 rmse=0.0434
+  2023-01-03 -> 2026-12-15  qual=15  tc_best=2027-01-02 tc_qual=2027-01-02
+      qualifying: m=0.90 w=7.76 B=-0.244 rmse=0.0510
+  2024-06-03 -> 2026-12-15  qual=15  tc_best=2027-03-18 tc_qual=2027-03-18
+      qualifying: m=0.90 w=10.50 B=-0.241 rmse=0.0488
+
+=== LPPL: lppl_nvda_2026 ===
+  2022-10-14 -> 2026-12-15  qual=15  tc_best=2028-06-14 tc_qual=2028-06-14
+      qualifying: m=0.90 w=4.20 B=-0.785 rmse=0.1615
+  2024-06-03 -> 2026-12-15  qual=0   tc_best=2028-06-14 tc_qual=None
+
+=== LPPL: lppl_twii_2026 ===
+  2023-01-03 -> 2026-12-15  qual=15  tc_best=2027-11-10 tc_qual=2027-11-10
+      qualifying: m=0.10 w=6.62 B=-6.996 rmse=0.0619
+  2024-06-03 -> 2026-12-15  qual=15  tc_best=2027-07-24 tc_qual=2027-07-24
+      qualifying: m=0.10 w=4.20 B=-3.856 rmse=0.0506

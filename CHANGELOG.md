@@ -5,6 +5,68 @@ All notable changes to the 經濟循環 (economic cycles) workspace.
 Format based on [Keep a Changelog](https://keepachangelog.com/); versioning: patch-only bumps
 (0.1.x) unless a minor bump is agreed with the owner.
 
+## [0.1.30] - 2026-12-16
+
+### Added — 12/16 update report: the reinstatement rally that failed, scored mid-flight
+
+- second follow-up report 《量化類比推論更新報告_20261216.md》 + PDF (31 pages,
+  owner-locked), fulfilling the 11/21 report's commitment to score its predictions
+  before the 2026-12-22 checkpoint; data through 2026-12-15 close, method,
+  partition (E2/E3/E4), weights (0.45/0.25/0.30) and Dirichlet k=24 unchanged
+  from 11/21
+- headline results: NVDA broke its pre-rally low on 12/14 (statement 3 of the
+  11/24 dot-com contrast report confirmed, 13 trading days) and closed below
+  -50% on 12/15 (-50.2%); NDX/TAIEX held their 11/20 lows through 16-17
+  trading days (TAIEX +0.19% from the low on 12/15); SPX made a marginal new
+  closing low; depth posterior unchanged by design (NDX P(terminal ≤-25%)
+  stays 66.1% [53.6, 78.1]) — December evidence is two-sided (NVDA/Fed/credit
+  vs index lows/hyperscalers/Oracle beat); timing posterior shifts to
+  35/45/20 (Dec/Q1/Q2+); trigger-table reversals documented (Fed HIKED 25bp
+  on 12/09, 10Y 4.93% — kills the "GS10 <4.5%" E1/E2 path; Oracle 5Y CDS
+  ~385bp near the 400bp E4 trigger; OpenAI revenue 20% below target; Taiwan
+  short-ban 3.0 — 6th full ban, effective 11/23)
+- new NVDA -50% touch cohort (n=7 historical): median endpoint -66.4%, deep
+  tail -86.9%, median touch→trough 0.7 months (≈2027-01-05), q25/q75 =
+  0.1/5.35 months; 3/7 precedents ended -51.9~-56.1%, 4/7 went -66~-90%;
+  table disclosed as hist-only (the incl-live medians move mechanically with
+  the live price — flagged in the scorecard for the 11/21 -49.7% figure)
+- scoring: 11/21 core predictions 9 of 12 direction calls hit or on-track,
+  1 reversed (Fed path — exogenous macro), 2 in progress; 11/24 report's
+  three checkable statements scored (NVDA hit, two pending); honest-limit
+  items added: timing partition lacks an "already bottomed in November"
+  cell, LPPL structural breakdown recorded (NVDA 2024-06 window: zero
+  qualifying fits)
+- event log 11/21-12/16 (events 6-11) with contemporaneous sourcing:
+  Huang reinstatement terms (11/23), short-ban 3.0, governance tail
+  transformation (12b-25 material weakness 12/04, "material" fine warning
+  in the 10-Q 12/09, Senate/House testimony 12/03+12/10), demand-side crack
+  (OpenAI/CRWV/BTC) and AI credit stress (Reuters), the Fed hike and the
+  second leg down (TAIEX -5.31% on 12/11, Oracle beat bought one day,
+  12/15 three-way asset split)
+- new pipeline `quant/scripts/build_analogs_update2.py` /
+  `build_stats_layer_update2.py` / `build_scenario_posterior_update2.py` →
+  `quant/output_update2/` (original `output/` and `output_update/` frozen);
+  conditional grid extended to -35/-40/-50 depths; live snapshot gains a
+  "has the 11/20 low broken" block per asset
+- sensitivity extended: new touch-15 empirical row (E4 6.7% vs touch-20's
+  12.5%) and a credit-tilt f3 variant (E4 29.9%, P(≤-25%) 67.6%) quantifying
+  "if Fed+credit should outweigh index resilience"
+- TAIEX 2026-12-15 close patched from the TWSE official API (Yahoo bar
+  empty): 36,102.06 (-2.50% on the day); recorded in the snapshot JSON and
+  the report's data section
+- dashboard refreshed to the 12-15 snapshot via new update2 bundle/export
+  variants (`bundle_dashboard_data_update2.py`, `export_dashboard_update2.py`);
+  NVDA forward stats now from the -50% cohort
+- PDF pipeline `pdf_build_quant/build_pdf_update2.py` +
+  `report_style_update2.html` (same Edge/pandoc/cover/qpdf chain): style
+  variant hides the pandoc metadata title block (duplicated the body's own
+  H1 and pushed the last four TOC entries onto an orphan page — TOC now
+  fits one page with page numbers); `edge_print` hardened against this
+  machine's Edge flakiness (fresh temp profile per attempt, stale-output
+  removal before print, poll-for-file wait — the launcher exits before the
+  async write lands); TOC page-number injection now scans from the body's
+  title block so section keys can't match TOC entries first
+
 ## [0.1.29] - 2026-11-24
 
 ### Added — "big up days inside the decline" event study: the dot-com contrast list
